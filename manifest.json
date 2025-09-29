@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Telegram Video Downloader",
+  "version": "1.0.10",
+  "description": "Download Telegram videos webapp from private channels that disable downloading and restrict saving content.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.telegram.org/*",
+        "https://webk.telegram.org/*",
+        "https://webz.telegram.org/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://web.telegram.org/*",
+    "https://webk.telegram.org/*",
+    "https://webz.telegram.org/*"
+  ]
+}
