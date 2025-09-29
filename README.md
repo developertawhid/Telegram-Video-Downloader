@@ -1,4 +1,4 @@
-# Telegram Media Downloader 📥
+# Telegram Video Downloader 📥
 
 An essential Chrome/Chromium extension for effortlessly downloading videos, audio, and images directly from the Telegram Web interface (WebK/WebZ), especially when native download options are absent or cumbersome.
 
